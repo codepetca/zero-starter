@@ -205,8 +205,8 @@
     },
     {
       "path": "src/web-export/compatibility/contract.json",
-      "sha256": "71359900610eff2ab86488e2551cc8b801772d7efb766c9c67df6a090768b2cb",
-      "bytes": 20664
+      "sha256": "ba599b785b14c285ff6fddbc0976eaf8221c16d298d39bd7943653ea379f035a",
+      "bytes": 17990
     },
     {
       "path": "src/web-export/compatibility/index.js",
@@ -324,5 +324,5 @@
       "bytes": 1796
     }
   ],
-  "closureSha256": "f5a01553ad4d89052e05426047793bf4cc3109474cd43dc4fccd4f93034f1690"
+  "closureSha256": "7880d451a24f2318227bd39d23f0500c29dcfcb5adb56e4a867aba85a9c16c24"
 }
